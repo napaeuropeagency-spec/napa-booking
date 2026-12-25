@@ -1,9 +1,9 @@
 /* NAPA booking site — offline cache. Raise V when files change. */
-const V = 'napa-booking-v1';
+const V = 'napa-booking-v2';
 const SHELL = [
-  './', 'fonts.css', 'logo.jpg', 'manifest.webmanifest',
+  './', 'logo.jpg', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',
-  ...['bengali', 'latin'].flatMap(s => [400, 500, 600, 700].map(w => `fonts/hind-siliguri-${s}-${w}-normal.woff2`))
+  'fonts/anek-bangla-bengali-wght-normal.woff2', 'fonts/anek-bangla-latin-wdth-normal.woff2'
 ];
 
 self.addEventListener('install', e => {
